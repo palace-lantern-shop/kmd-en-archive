@@ -1,0 +1,40 @@
+baseURL = "https://kmd-en-archive.pages.dev/"
+languageCode = "en-us"
+title = "KMD Bioscience - English Site Archive"
+
+# 内容输出
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+# 允许 raw HTML (因为文章和产品内容是 HTML)
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+# 分页
+[pagination]
+  pagerSize = 20
+
+# 永久链接
+[permalinks]
+  articles = "/articles/:slug/"
+  products = "/products/:slug/"
+
+# 输出格式
+[outputFormats]
+  [outputFormats.JSON]
+    mediaType = "application/json"
+    baseName = "index"
+    isPlainText = true
+
+# 菜单/分类
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+# 参数
+[params]
+  description = "KMD Bioscience English Site Archive - Antibody & Protein Services"
+  company = "KMD Bioscience"
+  year = "2024"

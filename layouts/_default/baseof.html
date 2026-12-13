@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ if .Title }}{{ .Title }} | {{ end }}KMD Bioscience</title>
+<meta name="description" content="{{ if .Params.description }}{{ .Params.description }}{{ else }}KMD Bioscience - Leading provider of recombinant protein expression, antibody production, and phage display services.{{ end }}">
+{{ if .Params.keywords }}<meta name="keywords" content="{{ .Params.keywords }}">{{ end }}
+<link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+
+<!-- 顶部导航 -->
+<header class="site-header">
+    <div class="container">
+        <div class="header-inner">
+            <a href="/" class="logo">
+                <span class="logo-text">KMD Bioscience</span>
+                <span class="logo-sub">English Archive</span>
+            </a>
+            <nav class="main-nav">
+                <a href="/" class="{{ if .IsHome }}active{{ end }}">Home</a>
+                <a href="/products/" class="{{ if eq .Section "products" }}active{{ end }}">Products</a>
+                <a href="/articles/" class="{{ if eq .Section "articles" }}active{{ end }}">Articles</a>
+                <a href="/categories/" class="{{ if eq .Section "categories" }}active{{ end }}">Categories</a>
+                <a href="/about/">About</a>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<!-- 主内容 -->
+<main class="main-content">
+{{ block "main" . }}{{ end }}
+</main>
+
+<!-- 页脚 -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>KMD Bioscience</h4>
+                <p>Leading provider of recombinant protein expression, antibody production, phage display, and immunoassay development services.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="/articles/">Technical Articles</a></li>
+                    <li><a href="/products/">Product Catalog</a></li>
+                    <li><a href="/categories/">Categories</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Archive Info</h4>
+                <ul>
+                    <li>460+ Articles</li>
+                    <li>36,000+ Products</li>
+                    <li>305+ Categories</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 KMD Bioscience. Archive version - English content recovery.</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

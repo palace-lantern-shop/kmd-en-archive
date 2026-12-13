@@ -1,0 +1,85 @@
+{{ define "main" }}
+<!-- Hero -->
+<section class="hero">
+    <div class="container">
+        <h1>KMD Bioscience</h1>
+        <p class="hero-sub">Recombinant Protein Expression · Antibody Production · Phage Display · Immunoassay Development</p>
+        <div class="hero-stats">
+            <div class="stat">
+                <div class="stat-num">460+</div>
+                <div class="stat-label">Technical Articles</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num">36,776</div>
+                <div class="stat-label">Products</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num">305</div>
+                <div class="stat-label">Categories</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="container">
+    <!-- 业务介绍 -->
+    <section class="intro">
+        <h2>Our Services</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <h3>🧬 Recombinant Protein Expression</h3>
+                <p>Prokaryotic, yeast, insect cell, and mammalian cell expression systems. Custom protein production with high purity and activity.</p>
+            </div>
+            <div class="service-card">
+                <h3>🔬 Antibody Production</h3>
+                <p>Monoclonal and polyclonal antibody development. Rabbit, mouse, sheep, camelid hosts available.</p>
+            </div>
+            <div class="service-card">
+                <h3>🧪 Phage Display</h3>
+                <p>Phage display library construction and screening. Peptide, antibody, and protein engineering.</p>
+            </div>
+            <div class="service-card">
+                <h3>📊 Immunoassay Development</h3>
+                <p>ELISA kit development, lateral flow assays, chemiluminescence, and custom immunoassay solutions.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 最新文章 -->
+    <section class="recent-articles">
+        <h2>Latest Articles</h2>
+        <div class="article-list">
+            {{ range first 12 (where .Site.RegularPages "Section" "articles") }}
+            <a href="{{ .RelPermalink }}" class="article-item">
+                <h3>{{ .Title }}</h3>
+                <p class="meta">
+                    {{ if .Params.date }}{{ .Params.date }}{{ end }}
+                    {{ if .Params.keywords }} · {{ printf "%v" .Params.keywords | truncate 80 }}{{ end }}
+                </p>
+                {{ if .Params.description }}<p class="desc">{{ printf "%v" .Params.description | truncate 150 }}</p>{{ end }}
+            </a>
+            {{ end }}
+        </div>
+        <div class="text-center">
+            <a href="/articles/" class="btn">View All Articles →</a>
+        </div>
+    </section>
+
+    <!-- 产品列表 -->
+    <section class="featured-products">
+        <h2>Featured Products</h2>
+        <div class="product-grid">
+            {{ range first 8 (where .Site.RegularPages "Section" "products") }}
+            <a href="{{ .RelPermalink }}" class="product-card">
+                <div class="product-name">{{ printf "%v" (.Params.prod_name | default .Title) }}</div>
+                <div class="product-catalog">{{ printf "%v" .Params.catalog_no }}</div>
+                {{ if .Params.summary }}<div class="product-summary">{{ printf "%v" .Params.summary | truncate 100 }}</div>{{ end }}
+            </a>
+            {{ end }}
+        </div>
+        <div class="text-center">
+            <a href="/products/" class="btn">Browse All Products →</a>
+        </div>
+    </section>
+</div>
+{{ end }}

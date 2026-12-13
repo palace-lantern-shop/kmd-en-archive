@@ -1,0 +1,51 @@
+{{ define "main" }}
+<div class="container">
+    <article class="single-article">
+        <header class="article-header">
+            <h1>{{ .Title }}</h1>
+            <div class="article-meta">
+                {{ if eq .Section "products" }}
+                    {{ if .Params.catalog_no }}<span class="badge">Cat# {{ .Params.catalog_no }}</span>{{ end }}
+                    {{ if .Params.molecule_name }}<span class="badge">{{ .Params.molecule_name }}</span>{{ end }}
+                    {{ if .Params.application }}<span class="badge">{{ .Params.application }}</span>{{ end }}
+                {{ else }}
+                    {{ if .Params.date }}<span class="date">📅 {{ .Params.date }}</span>{{ end }}
+                    {{ if .Params.keywords }}<span class="keywords">🏷 {{ .Params.keywords }}</span>{{ end }}
+                {{ end }}
+            </div>
+        </header>
+
+        <!-- 产品参数表 -->
+        {{ if eq .Section "products" }}
+        <div class="product-specs">
+            <h2>Product Information</h2>
+            <table class="specs-table">
+                {{ if .Params.catalog_no }}<tr><th>Catalog Number</th><td>{{ .Params.catalog_no }}</td></tr>{{ end }}
+                {{ if .Params.prod_name }}<tr><th>Product Name</th><td>{{ .Params.prod_name }}</td></tr>{{ end }}
+                {{ if .Params.molecule_name }}<tr><th>Molecule</th><td>{{ .Params.molecule_name }}</td></tr>{{ end }}
+                {{ if .Params.host }}<tr><th>Host</th><td>{{ .Params.host }}</td></tr>{{ end }}
+                {{ if .Params.reactivity }}<tr><th>Reactivity</th><td>{{ .Params.reactivity }}</td></tr>{{ end }}
+                {{ if .Params.antibody_type }}<tr><th>Type</th><td>{{ .Params.antibody_type }}</td></tr>{{ end }}
+                {{ if .Params.application }}<tr><th>Application</th><td>{{ .Params.application }}</td></tr>{{ end }}
+                {{ if .Params.size }}<tr><th>Size</th><td>{{ .Params.size }}</td></tr>{{ end }}
+                {{ if .Params.price }}<tr><th>Price</th><td>{{ .Params.price }}</td></tr>{{ end }}
+                {{ if .Params.storage }}<tr><th>Storage</th><td>{{ .Params.storage }}</td></tr>{{ end }}
+                {{ if .Params.purification }}<tr><th>Purification</th><td>{{ .Params.purification }}</td></tr>{{ end }}
+                {{ if .Params.immunogen }}<tr><th>Immunogen</th><td>{{ .Params.immunogen }}</td></tr>{{ end }}
+                {{ if .Params.buffer }}<tr><th>Buffer</th><td>{{ .Params.buffer }}</td></tr>{{ end }}
+            </table>
+        </div>
+        {{ end }}
+
+        <!-- 正文内容 -->
+        <div class="article-content">
+            {{ .Content }}
+        </div>
+
+        <!-- 文章底部 -->
+        <footer class="article-footer">
+            <a href="javascript:history.back()" class="btn-back">← Back to List</a>
+        </footer>
+    </article>
+</div>
+{{ end }}

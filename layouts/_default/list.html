@@ -1,0 +1,39 @@
+{{ define "main" }}
+<div class="container">
+    <div class="page-header">
+        <h1>{{ .Title }}</h1>
+        {{ if .Params.description }}<p class="page-desc">{{ .Params.description }}</p>{{ end }}
+    </div>
+
+    {{ $paginator := .Paginate .Pages }}
+    <div class="list-container">
+        {{ range $paginator.Pages }}
+        <a href="{{ .RelPermalink }}" class="list-item">
+            <h3>{{ .Title }}</h3>
+            <div class="meta">
+                {{ if eq .Section "products" }}
+                    {{ if .Params.catalog_no }}<span class="catalog">Cat# {{ .Params.catalog_no }}</span>{{ end }}
+                    {{ if .Params.summary }}<p class="summary">{{ .Params.summary | truncate 120 }}</p>{{ end }}
+                {{ else }}
+                    {{ if .Params.date }}<span class="date">{{ .Params.date }}</span>{{ end }}
+                    {{ if .Params.description }}<p class="summary">{{ .Params.description | truncate 150 }}</p>{{ end }}
+                {{ end }}
+            </div>
+        </a>
+        {{ end }}
+    </div>
+
+    <!-- 分页 -->
+    {{ if gt $paginator.TotalPages 1 }}
+    <nav class="pagination">
+        {{ if $paginator.HasPrev }}
+        <a href="{{ $paginator.Prev.URL }}" class="page-btn">← Prev</a>
+        {{ end }}
+        <span class="page-info">Page {{ $paginator.PageNumber }} / {{ $paginator.TotalPages }}</span>
+        {{ if $paginator.HasNext }}
+        <a href="{{ $paginator.Next.URL }}" class="page-btn">Next →</a>
+        {{ end }}
+    </nav>
+    {{ end }}
+</div>
+{{ end }}

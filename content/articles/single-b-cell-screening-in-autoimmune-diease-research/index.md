@@ -1,0 +1,30 @@
+---
+title: "Single B Cell Screening in Autoimmune Disease Research"
+url_key: "single-b-cell-screening-in-autoimmune-diease-research"
+date: 2024-03-05 09:10:56
+lastmod: 2024-03-05 09:13:28
+description: "KMD Bioscience has rich experience and strict quality control system in single B cell monoclonal antibody production services, and can provide customers with personalized customized services to meet t"
+keywords: "Single B Cell Screening,Monoclonal antibodies,targeting CD20"
+hits: 333
+category_id: "20b7af064b964a9382b57873e2fec3d6"
+image: "/userfiles/images/nrgwy/articles/img/2023/12/new-KMD%20Bioscience.png"
+---
+
+<p style="text-indent:20pt;">
+	<span style="font-size:14px;"><span style="font-family:arial,helvetica,sans-serif;"><span style="color:#000000;">Autoimmune disease is a disease caused by the body's immune system being mistakenly directed to attack the host itself, and more and more patients with autoimmune diseases need treatment. Researchers have now described more than 80 autoimmune diseases, which can be systemic, such as systemic lupus erythematosus(SLE), which affects the skin, joints, kidneys and central nervous system, or organical, such as type 1 diabetes, which primarily affects the body's pancreas. Loss of B cell or T cell tolerance is often associated with autoimmunity. In recent decades, the treatment of autoimmune diseases has shifted from the use of hormones and conventional immunosuppressive drugs to the use of biologics. The proliferation and maturation of B lymphocytes play an important role in the pathogenesis of autoimmune diseases.</span><span style="color:#0000ff;"> </span><a href="https://www.kmdbioscience.com/pages/rabbit-single-b-cell-screening-service.html"><span style="color:#000000;">Single B cell screening</span></a><span style="color:#000000;"> is becoming increasingly important in the treatment of autoimmune diseases. <a href="https://www.kmdbioscience.com/pages/monoclonal-antibody-service-platform.html">Monoclonal antibodies</a> that target B cells and plasma cells can effectively treat a wide range of autoimmune diseases, underscoring the importance of B cells in the pathogenesis of such diseases.</span></span></span></p>
+<p style="text-indent:20pt;">
+	 </p>
+<p style="text-indent:20pt;">
+	<span style="color:#000000;"><span style="font-size:14px;"><span style="font-family:arial,helvetica,sans-serif;">In autoimmune diseases, B-cell-associated monoclonal antibodies mainly target CD20, CD19, CD22, CD38 and B-cell activating factor (BAFF). Some drugs have been approved by the US Food and Drug Administration, such as rituximab, Beliuzumab, orfathomumab, etc.</span></span></span></p>
+<p style="text-indent:20pt;">
+	 </p>
+<p style="text-indent:20pt;">
+	<span style="color:#000000;"><span style="font-size:14px;"><span style="font-family:arial,helvetica,sans-serif;"><a href="https://www.kmdbioscience.com/product/YR1081.html">Antibodies targeting CD20</a> are currently the most widely used monoclonal antibodies, and although these antibodies have the same target, their structures and indications are quite different. The first generation of anti-CD20 drugs, such as rituximab, has good efficacy in pemphigus, rheumatoid arthritis, granulomatous polyvasculitis and microscopic polyvasculitis. Second-generation anti-CD20 drugs, including ocrelizumab, Oftolumab, and veltuzumab (not approved), contain both humanized and fully human monoclonal antibodies to reduce immunogenicity and extend the half-life of the drug. These drugs can bind Fc receptors on B cells more closely. The approved ocrelizumab and oftulizumab are mainly used in the treatment of multiple sclerosis. The third generation of anti-CD20 monoclonal antibodies, represented by Ortuzumab, has a different binding epitope from rituximab and does not induce CD20 aggregation or antibody internalization, so it is more effective and less resistant.</span></span></span></p>
+<p style="text-indent:20pt;">
+	 </p>
+<p style="text-indent:20pt;">
+	<span style="color:#000000;"><span style="font-size:14px;"><span style="font-family:arial,helvetica,sans-serif;">Inellizumab is a <a href="https://www.kmdbioscience.com/product/MA496.html">humanized anti-CD19 monoclonal antibody</a> that has been approved by the FDA for the treatment of neuromyelitis spectrum disorder (NMOSD). NMOSD is a rare recurrent autoimmune disease of the central nervous system that can lead to paralysis and blindness. Beliuzumab is a fully human anti-BAFF monoclonal antibody that rapidly reduces naive B cells and B cells in early developmental stages, and currently treats SLE and lupus nephritis. In addition, there are several drugs that target other B cell surface antigens, such as epratuzumab, which targets CD22, and daratumumab, which targets CD38, that are being tried for the treatment of SLE. SLE is characterized by the reaction of B cells with autoantigens to produce autoantibodies. These autoantibodies may appear years before the clinical onset of SLE. Overproduction of autoantibodies leads to an inflammatory cascade and a massive immune response that ultimately leads to organ damage in the patient. In addition to secreting autoantibodies, B cells also secrete cytokines that promote inflammation.B cells and plasma cells (effector B cells) play an important role in the pathogenesis of SLE, and their associated antigens are the main therapeutic targets, such as CD19, CD20, CD40, etc. (Figure 1).</span></span></span></p>
+<p style="text-indent: 20pt; text-align: center;">
+	<span style="color:#000000;"><span style="font-size:14px;"><span style="font-family:arial,helvetica,sans-serif;"><img alt="" src="/userfiles/images/nrgwy/articles/content/2024/03/Single%20B%20cell%20screening-kmdbioscience(4).png" /> </span></span></span></p>
+<p style="text-indent: 20pt; text-align: center;">
+	<span style="color:#000000;"><span style="font-size:14px;"><span style="font-family:arial,helvetica,sans-serif;">Figure 1: The maturation process of B cells</span></span></span></p>
